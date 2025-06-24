@@ -18,6 +18,8 @@ In general, you won't be able to do much with the files in this repository witho
 
 -   **data_02_UCLA_loneliness_scale_analysis.qmd** – This file contains code for performing statistical analysis on the data. 
 
+-   **data_03_UCLA_loneliness_scale_mock_tables.qmd** -This file contains code for generating results in the style of the mock table templates.
+
 -   **r folder**
 
     -   **missingness_pattern.R** - The function in this file creates a flextable showing missingness patterns for a data frame.
